@@ -1,4 +1,6 @@
-﻿# Biotech Startup Website
+﻿> [!NOTE]
+> This project was developed as part of an Upwork contract.
+# Biotech Startup Website
 
 A premium, modern React 19 + TypeScript web application built with Vite for a cutting-edge biotech startup. It features dynamic pages, modular CSS component-based design, and a responsive structure.
 
@@ -37,3 +39,4 @@ To run the project locally, ensure you have Node.js installed, then:
    ```bash
    npm run build
    ```
+
