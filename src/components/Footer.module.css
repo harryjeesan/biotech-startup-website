@@ -1,0 +1,39 @@
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem;
+  background-color: #2C3E50;
+  color: #FFFFFF;
+}
+
+.copyright {
+  font-size: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.quickLinks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+.quickLinks li {
+  margin-right: 20px;
+}
+
+.quickLinks a {
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.socialMedia {
+  margin-top: 1rem;
+}
+
+.socialLink {
+  color: #FFFFFF;
+  text-decoration: none;
+  margin-right: 10px;
+}

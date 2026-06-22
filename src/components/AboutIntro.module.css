@@ -1,0 +1,17 @@
+.aboutIntro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+}
+
+.aboutIntro h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.aboutIntro p {
+  font-size: 1rem;
+  color: #666666;
+  margin-bottom: 1rem;
+}
